@@ -1,3 +1,5 @@
+These are links to the original weekly reports (on the original gitlab repository) made alongside the project <br>
+
 [Prvi izveštaj (10.11. - 22.11.)](https://gitlab.com/matf-bg-ac-rs/course-rs/projects-2020-2021/06-timesweeper/-/wikis/10.11.-do-22.11.)
 
 [Drugi izveštaj (23.11. - 29.11.)](https://gitlab.com/matf-bg-ac-rs/course-rs/projects-2020-2021/06-timesweeper/-/wikis/23.11.-do-29.11.)
