@@ -13,7 +13,7 @@
 **Downloading project:**
 
 From terminal:
-- `git clone https://gitlab.com/matf-bg-ac-rs/course-rs/projects-2020-2021/06-timesweeper.git`
+- `git clone https://github.com/JovanDjordjevic/Timesweeper.git`
 
 Or download directly from [this link](https://gitlab.com/matf-bg-ac-rs/course-rs/projects-2020-2021/06-timesweeper/-/archive/master/06-timesweeper-master.zip).
 
